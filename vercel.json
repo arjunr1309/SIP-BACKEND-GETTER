@@ -1,0 +1,9 @@
+{
+  "framework": null,
+  "functions": {
+    "api/index.py": { "includeFiles": "public/quest-console.html" }
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index" }
+  ]
+}
